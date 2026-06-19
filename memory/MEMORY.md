@@ -1,0 +1,1 @@
+- [ToolCallChip: no logging](feedback_no_logging_in_toolcallchip.md) — Do not add console.log or any logging statements inside the ToolCallChip component

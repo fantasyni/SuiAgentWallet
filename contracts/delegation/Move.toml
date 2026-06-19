@@ -1,0 +1,14 @@
+[package]
+name = "delegation"
+edition = "2024.beta"
+version = "0.1.0"
+license = "Apache-2.0"
+
+[addresses]
+delegation = "0x0212038ebd99f7941fadb5b1c5cb69bb95e3015d8be3e99f7831e3ca2fa8b89d"
+
+# Sui, MoveStdlib, Bridge, and SuiSystem are auto-added by the compiler.
+# No explicit [dependencies] needed.
+
+[dependencies]
+Sui = { local = "./deps/sui/crates/sui-framework/packages/sui-framework" }
